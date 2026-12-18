@@ -18,7 +18,7 @@ I'm a Mobile Application Developer specializing in **React Native** and **Androi
 - 🔭 Currently building and maintaining cross-platform mobile apps
 - 🌱 Deep experience with in-app purchases, payments, social logins, and Google APIs
 - ✍️ I occasionally write about React Native on [dev.to](https://dev.to/salmanafzal775)
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/muhammad-suleman-afzal-946b89151/)
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/suleman-afzal-946b89151/)
 
 ---
 
@@ -148,6 +148,6 @@ I'm a Mobile Application Developer specializing in **React Native** and **Androi
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-suleman-afzal-946b89151/)
+[![LinkedIn](https://www.linkedin.com/in/suleman-afzal-946b89151/)
 
 </div>
